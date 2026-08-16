@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Data Analyst Portfolio | Customizable Template</title>
+    <title>Data Scientist Portfolio | Customizable Template</title>
     <meta
       name="description"
-      content="A sleek, modern, customizable one-page portfolio for Excel, Power BI and SQL data analysts."
+      content="A sleek, modern, customizable one-page portfolio for Excel, Power BI and SQL data scientists."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,7 +21,7 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <!-- =====================================================
+    <!-- =====================================================p
        EASY CUSTOMIZATION GUIDE
        1. Change your name, title, social links and email below.
        2. Change projects/case studies in js/data.js only.
@@ -36,7 +36,7 @@
         href="#top"
         onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
       >
-        <span class="brand-mark">DA</span>
+        <span class="brand-mark">DS</span>
         <span class="brand-line"></span>
         <span class="brand-text">Portfolio</span>
       </a>
@@ -51,10 +51,10 @@
 
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#about">About</a>
-        <a href="#toolbox">Toolbox</a>
+        <a href="#workflow">Workflow</a>
         <a href="#projects">Projects</a>
-        <a href="#services">Services</a>
-        <a href="#testimonials">Testimonials</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#areas of focus">Areas of Focus</a>
         <a href="#contact">Contact</a>
       </nav>
 
@@ -76,64 +76,80 @@
 
         <div class="container hero-grid">
           <div class="hero-copy reveal">
-            <p class="eyebrow"><span></span> Data Analyst Portfolio</p>
-            <h1>
-              Turning the Noise
-              <br />
-              of Data into the <em>Signal</em>
-              <br />
-              of Growth
-            </h1>
-            <p class="hero-text">
-              I build Excel, Power BI and SQL analytics solutions that help
-              teams understand performance, find opportunities and act with
-              confidence.
-            </p>
+            <p class="eyebrow"><span></span> Healthcare Data & AI Consultant</p>
+          <h1>
+  Turning Healthcare Data
+  <br />
+  into <em>Better Decisions</em>
+</h1>
+      <p class="hero-text">
+  I use analytics, experimentation, machine learning,
+  and data storytelling to explore complex healthcare problems,
+evaluate solutions, and support better decisions.</p>
             <div class="hero-actions">
               <a href="#projects" class="btn btn-primary"
-                >View Projects <span>↓</span></a
-              >
+                >View Projects <span>↓</span></a>
               <a href="#contact" class="btn btn-ghost">Hire Me</a>
             </div>
-            <div class="hero-stats" aria-label="Portfolio stats">
-              <div><strong>24+</strong><span>Dashboards</span></div>
-              <div><strong>120k+</strong><span>Rows Cleaned</span></div>
-              <div><strong>35%</strong><span>Avg. Insight Lift</span></div>
-            </div>
           </div>
+    <aside class="hero-orbit reveal" aria-label="Healthcare analytics preview">
+  <div class="orbit-card card-a">
+    <small>Door-to-Doctor Time</small>
+    <strong>−7.4 min</strong>
+    <span>AI-assisted triage</span>
+    <div class="mini-line">
+      <svg viewBox="0 0 220 60" preserveAspectRatio="none">
+        <polyline
+          class="trend-line"
+          points="5,48 40,44 75,38 110,34 145,25 180,20 215,10"
+        />
+      </svg>
+    </div>
+  </div>
+  <div class="orbit-card card-b">
+    <small>Experiment</small>
+    <strong>A/B Test</strong>
 
-          <aside class="hero-orbit reveal" aria-label="Analytics preview cards">
-            <div class="orbit-card card-a">
-              <small>Total Revenue</small>
-              <strong>$2.41M</strong>
-              <span>▲ 18.4% vs last month</span>
-              <div class="mini-line">
-                <svg viewBox="0 0 220 60">
-                  <polyline
-                    class="trend-line"
-                    points="10,50 50,40 80,20 120,28 160,10 210,18"
-                    fill="none"
-                    stroke="#00d9ff"
-                    stroke-width="4"
-                  />
-                </svg>
-              </div>
-            </div>
-            <div class="orbit-card card-b">
-              <small>Sales Quality</small>
-              <strong>94.2k</strong>
-              <div class="bars"><i></i><i></i><i></i><i></i><i></i></div>
-            </div>
-            <div class="orbit-card card-c">
-              <small>Segments</small>
-              <div class="ring"><span>63%</span></div>
-            </div>
-            <div class="orbit-card card-d">
-              <small>Model Accuracy</small>
-              <strong>98.2%</strong>
-              <span>SQL + Power BI</span>
-            </div>
-          </aside>
+    <div class="experiment-bars">
+      <div>
+        <span class="bar-label">Control</span>
+        <i style="height: 55%"></i>
+      </div>
+      <div>
+        <span class="bar-label">AI</span>
+        <i style="height: 82%"></i>
+      </div>
+    </div>
+  </div>
+  <div class="orbit-card card-c">
+    <small>95% Confidence Interval</small>
+
+    <div class="confidence-range">
+      <span>5.67</span>
+
+      <div class="range-line">
+        <i></i>
+      </div>
+
+      <span>9.13</span>
+    </div>
+
+    <strong class="range-value">minutes</strong>
+  </div>
+
+  <div class="orbit-card card-d">
+    <small>Healthcare AI</small>
+    <strong>Analytics</strong>
+
+    <div class="decision-flow">
+      <span>Data</span>
+      <b>→</b>
+      <span>Evidence</span>
+      <b>→</b>
+      <span>Decisions</span>
+    </div>
+  </div>
+</aside>
         </div>
       </section>
 
@@ -142,90 +158,88 @@
         <div class="container about-grid">
           <div class="about-card reveal">
             <img
-              src="assets/images/profile.svg"
+              src="assets/images/profile.png"
               alt="Profile placeholder illustration"
             />
           </div>
           <div class="reveal">
             <p class="eyebrow"><span></span> About Me</p>
-            <h2>James Isaac</h2>
+            <h2>AmatulBaasit Ayomikun Ghazal</h2>
             <p class="lead">
-              I am a data analyst focused on Excel automation, SQL analysis and
-              Power BI dashboard design. My work combines data cleaning,
-              business logic, storytelling and modern visual design.
+              I am a healthcare-focused data scientist and ML engineer with a background in Human Anatomy. I use data to explore 
+              complex healthcare problems and support better decisions. My work spans healthcare analytics, 
+              A/B testing, statistical analysis, machine learning, with a focus on turning data into clear, actionable insights.
             </p>
-            <div class="skills">
-              <span>Excel</span><span>Power BI</span><span>DAX</span
-              ><span>SQL</span><span>Power Query</span><span>Dashboard UI</span>
-            </div>
+           <div class="skills">
+  <span>Python</span><span>SQL</span><span>Power BI</span><span>Excel</span><span>Tableau</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span></span>
+  <span>Matplotlib</span><span>TensorFlow</span><span>Streamlit</span><span>Git</span>
+</div>
           </div>
         </div>
       </section>
 
       <!-- ===================== TOOLBOX SECTION ===================== -->
-      <section class="section-pad toolbox" id="toolbox">
-        <div class="container toolbox-grid">
-          <div class="reveal">
-            <p class="eyebrow"><span></span> Workflow</p>
-            <h2>The Toolbox Trace</h2>
-            <p class="lead">
-              Every insight starts with clean data and ends with a clear story.
-              My workflow connects Excel precision, SQL structure and Power BI
-              storytelling.
-            </p>
+     <section class="section-pad toolbox" id="workflow">
+  <div class="container toolbox-grid">
+    <div class="reveal">
+      <p class="eyebrow"><span></span> Workflow</p>
+      <h2>From Problem to Insight</h2>
 
-            <div class="tool-cards">
-              <article>
-                <span>01</span>
-                <h3>Excel Mastery</h3>
-                <p>
-                  Clean raw files, build logic checks, create pivot models and
-                  prepare data for reporting.
-                </p>
-              </article>
-              <article>
-                <span>02</span>
-                <h3>SQL Thinking</h3>
-                <p>
-                  Join tables, create business-ready datasets and validate
-                  numbers before visualization.
-                </p>
-              </article>
-              <article>
-                <span>03</span>
-                <h3>Power BI Story</h3>
-                <p>
-                  Design executive dashboards with DAX, modern UI layout and
-                  decision-focused KPIs.
-                </p>
-              </article>
-            </div>
-          </div>
+      <p class="lead">
+        I start with the problem, not the tool. My workflow moves from
+        understanding the question to preparing the data, finding evidence
+        and turning the analysis into something people can act on.
+      </p>
 
-          <div class="code-window reveal" aria-label="Sample DAX code block">
-            <div class="window-dots">
-              <span></span><span></span><span></span>
-            </div>
-            <pre><code>// DAX Measure
-YoY Growth % =
-VAR CurrentYear =
-    CALCULATE(
-        [Total Revenue],
-        DATESYTD('Date'[Date])
-    )
-VAR PreviousYear =
-    CALCULATE(
-        [Total Revenue],
-        SAMEPERIODLASTYEAR('Date'[Date])
-    )
-RETURN
-    DIVIDE(
-        CurrentYear - PreviousYear,
-        PreviousYear
-    )</code></pre>
-          </div>
-        </div>
-      </section>
+      <div class="tool-cards">
+        <article>
+          <span>01</span>
+          <h3>Understand</h3>
+          <p>
+            Define the problem, understand the context and identify what
+            needs to be measured before touching the data.
+          </p>
+        </article>
+
+        <article>
+          <span>02</span>
+          <h3>Investigate</h3>
+          <p>
+            Clean, explore and analyze the data to uncover patterns,
+            relationships and evidence that answer the question.
+          </p>
+        </article>
+
+        <article>
+          <span>03</span>
+          <h3>Decide</h3>
+          <p>
+            Translate the findings into clear insights, practical
+            recommendations and solutions that support better decisions.
+          </p>
+        </article>
+      </div>
+    </div>
+
+    <div class="code-window reveal" aria-label="Analytics workflow">
+      <div class="window-dots">
+        <span></span><span></span><span></span>
+      </div>
+
+      <pre><code>// My approach
+
+Problem
+   ↓
+Data
+   ↓
+Analysis
+   ↓
+Evidence
+   ↓
+Decision</code></pre>
+    </div>
+  </div>
+</section>
 
       <!-- ===================== PROJECT GALLERY ===================== -->
       <section class="section-pad" id="projects">
@@ -249,83 +263,79 @@ RETURN
       </section>
 
       <!-- ===================== SERVICES ===================== -->
-      <section class="section-pad services" id="services">
-        <div class="container section-head reveal">
-          <p class="eyebrow"><span></span> Services</p>
+      <section class="section-pad services" id="solutions">
+    <div class="container section-head reveal">
+    <p class="eyebrow"><span></span> What I Do</p>
 
-          <h2>Let's Build Something</h2>
+    <h2>Analytics for Better Decisions</h2>
 
-          <p class="lead">
-            Premium analytics, reporting and dashboard solutions tailored to
-            your business.
-          </p>
-        </div>
+    <p class="lead">
+      Data, analytics and intelligent solutions designed around the problems that matter.
+    </p>
+  </div>
 
-        <div class="container services-grid" id="servicesGrid"></div>
-      </section>
+  <div class="container services-grid" id="servicesGrid"></div>
+</section>
 
       <!-- ===================== TESTIMONIALS ===================== -->
-      <section class="section-pad testimonials" id="testimonials">
-        <div class="container section-head reveal">
-          <p class="eyebrow"><span></span> Social Proof</p>
-          <h2>What Clients Say</h2>
-        </div>
-        <div class="container testimonial-grid reveal">
-          <blockquote>
-            <div class="stars">★★★★★</div>
+     <section class="section-pad testimonials" id="areas of focus">
+  <div class="container section-head reveal">
+    <p class="eyebrow"><span></span> Areas of Focus</p>
 
-            <p class="testimonial-text">
-              "The dashboard made our numbers easy to understand and helped us
-              see what was slowing revenue growth."
-            </p>
+    <h2>Where Data Creates Value</h2>
 
-            <div class="testimonial-author">
-              <h4>Abiola Mariah</h4>
-              <span>Founder, BHMP Network</span>
-            </div>
-          </blockquote>
-          <blockquote>
-            <div class="stars">★★★★</div>
+    <p class="lead">
+      I focus on using data, analytics and AI to understand complex
+      healthcare and operational problems.
+    </p>
+  </div>
 
-            <p class="testimonial-text">
-              "Clean design, strong analysis and very clear communication from
-              start to finish."
-            </p>
+  <div class="container testimonial-grid reveal">
+    <blockquote>
+      <div class="stars">01</div>
 
-            <div class="testimonial-author">
-              <h4>Mike Harry</h4>
-              <span>Operations Manager</span>
-            </div>
-          </blockquote>
-          <blockquote>
-            <div class="stars">★★★★★</div>
+      <p class="testimonial-text">
+        <strong>Healthcare Operations</strong><br />
+        Patient flow, waiting times, resource utilization and performance
+        measurement.
+      </p>
+    </blockquote>
 
-            <p class="testimonial-text">
-              "Our Excel process became faster, cleaner and easier for the whole
-              team to use."
-            </p>
+    <blockquote>
+      <div class="stars">02</div>
 
-            <div class="testimonial-author">
-              <h4>Elizabeth Jane</h4>
-              <span>Business Owner</span>
-            </div>
-          </blockquote>
-        </div>
-      </section>
+      <p class="testimonial-text">
+        <strong>Data & Decision Intelligence</strong><br />
+        Turning complex datasets into clear insights, dashboards and
+        decision-ready evidence.
+      </p>
+    </blockquote>
+
+    <blockquote>
+      <div class="stars">03</div>
+
+      <p class="testimonial-text">
+        <strong>Healthcare AI & Machine Learning</strong><br />
+        Exploring practical AI applications with evaluation, monitoring and
+        responsible implementation in mind.
+      </p>
+    </blockquote>
+  </div>
+</section>
 
       <!-- ===================== CONTACT SECTION ===================== -->
       <section class="section-pad contact" id="contact">
         <div class="container contact-grid">
           <div class="reveal">
             <p class="eyebrow"><span></span> Contact</p>
-            <h2>Let’s build something useful with your data.</h2>
+            <h2>Let's Talk About Your Data.</h2>
             <p class="lead">
-              Need a dashboard, report automation or a clean portfolio project?
-              Send a message and I will reply.
+              Have a healthcare, analytics or AI problem you'd like to explore?
+        Let's start with the problem and see what the data can tell us.
             </p>
             <ul class="contact-list">
               <li>
-                ✉ <a href="mailto:yourname@email.com">yourname@email.com</a>
+                ✉ <a href="mailto:amatulbaasitghazal@gmail.com">amatulbaasitghazal@gmail.com</a>
               </li>
               <li>
                 🔗
@@ -333,7 +343,7 @@ RETURN
                   href="https://www.linkedin.com"
                   target="_blank"
                   rel="noopener"
-                  >LinkedIn Profile</a
+                  >www.linkedin.com/in/amatulbaasitghazal</a
                 >
               </li>
               <li>🌍 Available for remote projects worldwide</li>
@@ -347,7 +357,7 @@ RETURN
         -->
           <form
             class="contact-form reveal"
-            action="https://formsubmit.co/yourname@email.com"
+            action="https://formsubmit.co/amatulbaasitghazal@gmail.com"
             method="POST"
           >
             <input
@@ -391,11 +401,10 @@ RETURN
       <div class="container footer-grid">
         <!-- Left -->
         <div class="footer-about">
-          <h3>James</h3>
+          <h3>AmatulBaasit Ghazal</h3>
 
           <p>
-            Turning raw data into clear business decisions through Power BI,
-            Excel, SQL and modern analytics solutions.
+            Turning complex healthcare and operational data into clear insights, better decisions, and practical analytics solutions.
           </p>
         </div>
 
@@ -405,8 +414,8 @@ RETURN
 
           <a href="#about">About</a>
           <a href="#projects">Projects</a>
-          <a href="#services">Services</a>
-          <a href="#testimonials">Testimonials</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#areas of focus">Areas of Focus</a>
           <a href="#contact">Contact</a>
         </div>
 
@@ -416,7 +425,7 @@ RETURN
 
           <div class="social-icons">
             <!-- Email -->
-            <a href="mailto:jamex361@gmail.com" aria-label="Email">
+            <a href="mailto:amatulbaasitghazal@gmail.com" aria-label="Email">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
                 <path d="M4 5h16v14H4z" />
                 <path d="M4 7l8 6 8-6" />
@@ -425,7 +434,7 @@ RETURN
 
             <!-- LinkedIn -->
             <a
-              href="https://linkedin.com/in/YOUR-LINKEDIN"
+              href="https://www.linkedin.com/in/amatulbaasitghazal"
               target="_blank"
               aria-label="LinkedIn"
             >
@@ -437,7 +446,7 @@ RETURN
             </a>
 
             <!-- X -->
-            <a href="https://x.com/YOUR_HANDLE" target="_blank" aria-label="X">
+            <a href="https://x.com/@Medic_Techgal" target="_blank" aria-label="X">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
                 <path d="M18 3L6 21" />
                 <path d="M6 3l12 18" />
@@ -448,7 +457,7 @@ RETURN
       </div>
 
       <div class="footer-bottom container">
-        <p>© <span id="year"></span> James Isaac. All rights reserved.</p>
+        <p>© <span id="year"></span> AmatulBaasit Ghazal. All rights reserved.</p>
 
         <p>Built with HTML, CSS & JavaScript</p>
       </div>

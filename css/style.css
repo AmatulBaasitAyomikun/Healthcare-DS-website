@@ -5,16 +5,23 @@
    ===================================================== */
 
 :root {
-  --brand: #00d9ff;
-  --brand-2: #7c3aed;
-  --bg: #05070a;
-  --surface: rgba(12, 18, 24, 0.78);
-  --surface-2: rgba(16, 24, 32, 0.92);
-  --text: #f4f7fb;
-  --muted: #9aa7b7;
-  --line: rgba(255, 255, 255, 0.09);
-  --shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+  --brand: #4FD1C5;
+  --brand-2: #6C8EF5;
+
+  --bg: #07111A;
+
+  --surface: rgba(15, 29, 40, 0.82);
+  --surface-2: rgba(20, 38, 51, 0.94);
+
+  --text: #F3F7F6;
+  --muted: #9BAFB5;
+
+  --line: rgba(180, 220, 220, 0.12);
+
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.38);
+
   --radius: 24px;
+
   --font: "Inter", system-ui, sans-serif;
   --mono: "JetBrains Mono", monospace;
   --display: "Manrope", sans-serif;
@@ -333,7 +340,7 @@ h1 em {
   margin: 8px 0;
 }
 .orbit-card span {
-  color: #27f0a6;
+  color: var(--brand);
   font-size: 0.8rem;
   font-weight: 800;
 }
@@ -623,7 +630,7 @@ pre {
   border: 1px solid color-mix(in srgb, var(--brand) 25%, var(--line));
 }
 .stars {
-  color: #ffc107;
+  color: var(--brand-2);
   font-size: 1.2rem;
   margin-bottom: 15px;
   letter-spacing: 3px;
